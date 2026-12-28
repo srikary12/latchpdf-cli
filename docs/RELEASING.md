@@ -1,3 +1,15 @@
+# Merging a pull request
+
+GitHub tests each pull request on Linux. For the Mac, run this on one, with the pull request's branch checked out
+and pushed:
+
+```bash
+./mac-check.sh
+```
+
+It tests that exact commit and marks it "Tested on a Mac", which `main` requires. Run it again after any new commit.
+It runs the pull request's code on your computer, so read all of someone else's first.
+
 # Making a release
 
 1. Through a pull request, raise `version` in `cmd/latchpdf/main.go`. Look for known security problems too,
