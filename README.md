@@ -7,7 +7,13 @@ This is the command line version of the [LatchPDF app for Mac](https://latchpdf.
 
 ## Install
 
-You need [Go](https://go.dev/dl/) 1.27 or later:
+With [Homebrew](https://brew.sh), on a Mac or Linux:
+
+```bash
+brew install srikary12/tap/latchpdf
+```
+
+Or with [Go](https://go.dev/dl/) 1.27.5 or later:
 
 ```bash
 go install github.com/srikary12/latchpdf-cli/cmd/latchpdf@latest
@@ -19,7 +25,8 @@ If your terminal then can't find `latchpdf`, add Go's folder to your `PATH`:
 export PATH="$PATH:$(go env GOPATH)/bin"
 ```
 
-The first command you run takes a second or two longer, while the PDF engine is prepared.
+Both build it on your computer, which takes a minute or so. The first command you run takes a second or two
+longer, while the PDF engine is prepared.
 
 ## What it does
 
