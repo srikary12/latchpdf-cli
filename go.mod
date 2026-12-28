@@ -1,6 +1,6 @@
 module github.com/srikary12/latchpdf-cli
 
-go 1.27
+go 1.27.5
 
 require (
 	github.com/klippa-app/go-pdfium v1.22.0
